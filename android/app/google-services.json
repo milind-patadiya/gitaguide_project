@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "549977058907",
+    "project_id": "gitaguide-10c6b",
+    "storage_bucket": "gitaguide-10c6b.firebasestorage.app",
+    "firebase_url": "https://gitaguide-10c6b-default-rtdb.asia-southeast1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549977058907:android:5b6926c601f33945e2d97e",
+        "android_client_info": {
+          "package_name": "com.marwadiuniversity.gitaguide_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAeL01n7YzYuucMTdmmhHdtv-WaJFkacw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

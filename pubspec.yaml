@@ -1,0 +1,56 @@
+name: gitaguide
+description: "A spiritual guidance app built for Marwadi University project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Mandatory for Firebase and UI
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.1
+  firebase_database: ^11.3.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  shared_preferences: ^2.3.5
+  audioplayers: ^6.1.0
+  provider: ^6.1.2
+  share_plus: ^10.1.3
+  csv: ^6.0.0
+  file_picker: ^8.1.4
+  google_generative_ai: ^0.4.6
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/logo.png"
+    background_color: "#ffffff"
+    theme_color: "#ffa500"
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # ASSETS SECTION - DO NOT CHANGE THE SPACES
+  assets:
+    - assets/logo.png
+    - assets/mulogo-removebg-preview.png
+    - assets/audio/
+    - .env
